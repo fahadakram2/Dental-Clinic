@@ -2,18 +2,13 @@
 node_modules/
 build/
 .env
-npm-debug.log
-.DS_Store
 
-# Visual Studio / .NET
+# .NET
 bin/
 obj/
-.vscode/
-*.user
-*.suo
-*.userosscache
-*.sln.docstates
+appsettings.Development.json
+appsettings.Local.json
 
-# General
-.vscode/
-*.log
+# Secrets
+secrets.json
+*.db
